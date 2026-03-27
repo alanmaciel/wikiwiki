@@ -1,0 +1,10 @@
+services:
+  wiki:
+    build: .
+    ports:
+      - "8080:8080"
+    volumes:
+      - ./storage:/storage
+    environment:
+      ADDR: ":8080"
+      DB_PATH: "/storage/wiki.db"
